@@ -1,6 +1,7 @@
 # Welcome to the PostGeoSQL wiki!
 1) This is a free research international project that is not subject to any planning.
 2) The project depends on the knowledge, skills, interest, creative inspiration, mental tension and generation of new ideas and methods of solving spatial problems in simple ways in its participants, as well as on the pleasure derived from the work done.
+3) The concept of PostGeoSQL is to develop functions that work for all DBMSs that support CTE (Common Table Expressions) query types and have a spatial extension, for example: PostgreSQL/PostGIS, SQLite/SpatiaLite, etc.
 
     For reference:
 1) I got the desire to understand the behavior of SQL code in 2017, as a result of attending the PGConf.Russia 2017 conference and observing the behavior of programmers when they solve various tasks using PostgreSQL and PostGIS DBMS.
