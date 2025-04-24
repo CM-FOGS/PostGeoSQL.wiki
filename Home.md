@@ -7,7 +7,7 @@
 1) I got the desire to understand the behavior of SQL code in 2017, as a result of attending the PGConf.Russia 2017 conference and observing the behavior of programmers when they solve various tasks using PostgreSQL and PostGIS DBMS.
 2) Being familiar with the Geographic Information Systems Stack Exchange website since May 2018 helped spark my interest in writing code.  
 3) In 2020, my first function ST_LongestAxisPolygonsFromVoronoiDiagrams was developed. From that moment, it became clear to me that programming is a complex creative process, which became my favorite pastime and which turned into a PostGeoSQL research international project in 2024. 
-4) The geospatial function ST_CentroidOnSurface was written in 3 minutes, ST_VoronoiDiagramsFromPolygons and ST_VoronoiDiagramsFromLines was developed over 4 years, ST_GeoAstroideFractionalDegree (ST_GeoAstroideAsymmetricalFractionalDegree) was developed over 7 years :-)...
+4) The geospatial function ST_CentroidOnSurface was written in 3 minutes, ST_VoronoiDiagramsFromPolygons and ST_VoronoiDiagramsFromLines was developed over 4 years, ST_GeoAstroide (ST_GeoAstroideAsymmetrical) was developed over 7 years :-)...
 
 
 
